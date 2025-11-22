@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кейс-дослідження: Професійна освіта</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Навігація */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover { color: #3498db; }
+
+        /* Головний банер */
+        .hero {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .hero h1 { margin: 0; font-size: 2.5em; }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Картки */
+        section {
+            background: white;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 { border-bottom: 2px solid #3498db; display: inline-block; color: #2c3e50; }
+
+        .country-card {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+            align-items: flex-start;
+        }
+
+        /* Адаптивність для мобільних */
+        @media (max-width: 768px) {
+            .country-card { flex-direction: column; }
+            .country-img { width: 100% !important; height: auto !important; }
+        }
+
+        /* Стиль зображень-заглушок */
+        .country-img {
+            width: 40%;
+            height: 250px;
+            background-color: #ddd;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Стиль кнопок замість відео */
+        .yt-button {
+            display: inline-block;
+            background-color: #e74c3c; /* YouTube Red */
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .yt-button:hover { background-color: #c0392b; }
+        .yt-button i { margin-right: 8px; }
+
+        /* Таблиця */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #2c3e50; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#germany">Німеччина</a>
+        <a href="#switzerland">Швейцарія</a>
+        <a href="#austria">Австрія</a>
+        <a href="#comparison">Порівняння</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Професійна освіта: DACH</h1>
+        <p>Порівняльний аналіз систем</p>
+    </div>
+
+    <div class="container">
+
+        <section id="germany">
+            <h2><i class="fas fa-flag"></i> Німеччина</h2>
+            <div class="country-card">
+                <img class="country-img" src="https://placehold.co/600x400/2c3e50/FFF?text=Germany+Factory" alt="Німеччина">
+                
+                <div class="content">
+                    <p>Класична дуальна система. Робота на заводі + теорія в школі.</p>
+                    <ul>
+                        <li><b>Масштаб:</b> Понад 300 професій.</li>
+                        <li><b>Оплата:</b> Учні отримують зарплату.</li>
+                    </ul>
+                    
+                    <a href="https://www.youtube.com/results?search_query=dual+education+system+germany" target="_blank" class="yt-button">
+                        <i class="fab fa-youtube"></i> Знайти відео про Німеччину
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="switzerland">
+            <h2><i class="fas fa-flag"></i> Швейцарія</h2>
+            <div class="country-card">
+                <img class="country-img" src="https://placehold.co/600x400/c0392b/FFF?text=Switzerland+Tech" alt="Швейцарія">
+                
+                <div class="content">
+                    <p>Високотехнологічна та гнучка система. Престижний вибір.</p>
+                    <ul>
+                        <li><b>ВНЗ:</b> Легкий вступ до університетів.</li>
+                        <li><b>Інновації:</b> Швидке оновлення програм.</li>
+                    </ul>
+
+                    <a href="https://www.youtube.com/results?search_query=swiss+vet+system+explained" target="_blank" class="yt-button">
+                        <i class="fab fa-youtube"></i> Знайти відео про Швейцарію
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="austria">
+            <h2><i class="fas fa-flag"></i> Австрія</h2>
+            <div class="country-card">
+                <img class="country-img" src="https://placehold.co/600x400/e67e22/FFF?text=Austria+College" alt="Австрія">
+                
+                <div class="content">
+                    <p>Поєднання дуальної системи та технічних коледжів (HTL).</p>
+                    <ul>
+                        <li><b>HTL:</b> 5 років навчання = інженер.</li>
+                        <li><b>Гарантії:</b> Держава підтримує кожного.</li>
+                    </ul>
+
+                    <a href="https://www.youtube.com/results?search_query=austria+dual+vocational+training" target="_blank" class="yt-button">
+                        <i class="fab fa-youtube"></i> Знайти відео про Австрію
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="comparison">
+            <h2>Порівняння</h2>
+            <table>
+                <tr>
+                    <th>Характеристика</th>
+                    <th>Німеччина</th>
+                    <th>Швейцарія</th>
+                    <th>Австрія</th>
+                </tr>
+                <tr>
+                    <td>Роль бізнесу</td>
+                    <td>Висока</td>
+                    <td>Дуже висока</td>
+                    <td>Висока</td>
+                </tr>
+                <tr>
+                    <td>Унікальність</td>
+                    <td>Масштабність</td>
+                    <td>Доступ до ВНЗ</td>
+                    <td>Коледжі HTL</td>
+                </tr>
+            </table>
+        </section>
+
+    </div>
+    
+    <footer style="text-align: center; padding: 30px; color: #777;">
+        &copy; 2025 Дослідження освітніх систем
+    </footer>
+
+</body>
+</html>
